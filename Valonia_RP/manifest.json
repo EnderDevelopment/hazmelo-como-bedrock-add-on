@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Valonia E.M.R.G.V RP",
+    "description": "Valonia resource pack: visuals, names and interface text for the geopolitical world.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 26, 62],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "uuid-placeholder",
+      "version": [1, 26, 62]
+    }
+  ]
+}

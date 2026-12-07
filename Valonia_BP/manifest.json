@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Valonia E.M.R.G.V BP",
+    "description": "Valonia geopolitical open-world system: nation and role quotas, NPC substitution, wanted stars, streaming spawns and high command tools.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 26, 62],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "uuid-placeholder",
+      "version": "1.0.0",
+      "entry": "scripts/main.js",
+      "dependencies": [
+        { "module_name": "@minecraft/server", "version": "2.9.0" },
+        { "module_name": "@minecraft/server-ui", "version": "2.1.0" }
+      ]
+    }
+  ]
+}
